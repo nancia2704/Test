@@ -2,4 +2,22 @@ Commande pour créer un depot local : git init
 
  pour voir ce les contenus : git status
 
- 
+ mamorona anle izy : git add
+
+ valider changement : commit 
+
+ git status
+
+ git commit -m "[initialisation][accueil] creation index.html"
+
+  git status
+
+  git remote add origin https://github.com/nancia2704/Test.git
+
+   git push -u origin master
+
+   git branch develop
+
+   git branch
+
+   git push -u origin develop
